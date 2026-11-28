@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Jeśli korzystacie z tych danych, podajcie źródło. / If you use this data, please cite it."
+type: dataset
+title: "Modele obsługujące język polski: badanie 150 otwartych modeli w 20 zadaniach na RTX 5090"
+authors:
+  - name: "redAi Lab"
+version: "1.1"
+date-released: "2026-11-14"
+doi: "10.5281/zenodo.24187301"
+license: CC-BY-4.0
+url: "https://redai.pl/lab/modele-obslugujace-jezyk-polski-rtx-5090/"
+repository: "https://huggingface.co/datasets/redaipl/modele-obslugujace-jezyk-polski-rtx-5090"
+keywords:
+  - polish
+  - llm
+  - benchmark
+  - llm-as-a-judge
+  - rtx-5090
+  - gguf
+  - ollama
+  - bielik
